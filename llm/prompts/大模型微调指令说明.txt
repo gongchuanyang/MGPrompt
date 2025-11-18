@@ -1,0 +1,23 @@
+https://zhuanlan.zhihu.com/p/659154202
+
+#
+ [
+     {
+         "instruction": "Please write the answer to this formula.",
+         "input": "1+1",
+         "output": "2",
+     },
+     {
+         "instruction": "Write an article about AI",
+         "input": "",
+         "output": "xxxxxxxxxx",
+     },
+ ]
+
+
+
+
+适用场景
+如果您需要一个多功能语言模型，用于完成各种 NLP 任务（如翻译、分类或摘要），选择 Llama-2-7b。
+如果您需要一个优化对话体验的模型（如聊天机器人、对话助手），选择 Llama-2-7b-chat 会更合适。
+简言之，Llama-2-7b 是通用版本，而 Llama-2-7b-chat 是针对对话任务进一步优化的专用版本。
